@@ -369,7 +369,7 @@ if "%CYGWIN_INSTALL_PAF%" == "yes" (
         echo.
         echo [Details]
         echo Name^=Cygwin Portable
-        echo AppID^=CygwinPortable-teredesai.com
+        echo AppID^=CygwinPortable-sukucorp
         echo Publisher^=sukucorp
         echo Homepage^=%ProjectURI%
         echo Category^=Utilities
@@ -425,7 +425,7 @@ if "%CYGWIN_INSTALL_PAF%" == "yes" (
         echo         href="http://www.cygwin.com/"^>Cygwin Homepage^</a^>.^</p^>
         echo         ^<p^>Cygwin Portable is a setup script that automatically installs Cygwin, converts it into a portable
         echo         installation, and optionally integrates it into PortableApps.com platform. Cygwin Portable is hosted
-        echo         at ^<a href="http://www.teredesai.com"^>%ProjectURI%^</a^>.^</p^>
+        echo         at ^<a href="%ProjectURI%"^>%ProjectURI%^</a^>.^</p^>
         echo         ^<p^>The following launcher items are installed by Cygwin Portable:^</p^>
         echo         ^<ul^>
         echo             ^<li^>^<b^>Cygwin Terminal:^</b^> Starts Cygwin terminal.^</li^>
