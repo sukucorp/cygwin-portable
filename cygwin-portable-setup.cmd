@@ -51,8 +51,8 @@ rem Dev option - Whether to retain intermediate files
 set RetainTemp=no
 
 rem Version and URI info
-set Version=20190121
-set ProjectURI=http://www.example.com/tbd
+set Version=20190124
+set ProjectURI=https://cygwin-portable.sourceforge.io/
 
 echo ################################################################################
 echo # Installing Cygwin Portable V %Version%
