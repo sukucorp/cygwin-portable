@@ -327,7 +327,7 @@ echo # Creating %PostInstall%
         rem This fork seems to be actively maintained
         echo wget --no-verbose -O /usr/local/bin/apt-cyg https://raw.githubusercontent.com/kou1okada/apt-cyg/master/apt-cyg
         echo chmod +x /usr/local/bin/apt-cyg
-        echo apt-cyg --use-setuprc --no-verify --no-check-certificate --no-update-setup --noupdate completion-install
+        echo apt-cyg --no-verify --no-check-certificate --no-update-setup --noupdate completion-install
         echo.
     )
     if "%CYGWIN_INSTALL_PAF%" == "yes" (
