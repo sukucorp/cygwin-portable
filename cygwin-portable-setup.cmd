@@ -28,7 +28,7 @@ set CYGWIN_USERNAME=admin
 
 rem Select the default set of packages to be installed
 rem Post installation, either the files can be installed via running setup again or using apt-cyg
-set CYGWIN_PACKAGES=bash-completion,bc,bind-utils,cabextract,curl,cygutils-extra,dos2unix,inetutils,less,lftp,nc,openssh,ping,pv,rsync,itime,unzip,vim,w3m,wget,whois,zip
+set CYGWIN_PACKAGES=bash-completion,bc,bind-utils,cabextract,curl,cygutils-extra,dos2unix,inetutils,less,lftp,nc,openssh,ping,pv,rsync,time,unzip,vim,w3m,wget,whois,zip
 
 rem If set to "yes", apt-cyg will be downloaded and installed
 set CYGWIN_INSTALL_APT=yes
@@ -124,10 +124,10 @@ if "%CYGWIN_PACKAGES%" == "" (
     set Packages=wget,dos2unix,%CYGWIN_PACKAGES%
 )
 if "%CYGWIN_INSTALL_APT%" == "yes" (
-    set Packages=wget,ca-certificates,gnupg,%Packages%
+    set Packages=wget,gnupg,%Packages%
 )
 if "%CYGWIN_INSTALL_X%" == "yes" (
-    set Packages=at-spi2-core,cygutils-x11,gvim,xauth,xinit,xlaunch,xorg-server,%Packages%
+    set Packages=cygutils-x11,gvim,xinit,xlaunch,%Packages%
 )
 if "%CYGWIN_INSTALL_PAF%" == "yes" (
    set Packages=ImageMagick,%Packages%
