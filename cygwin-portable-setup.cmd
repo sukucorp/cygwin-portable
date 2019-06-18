@@ -194,6 +194,10 @@ echo # Creating %CygwinDir%\cygwin-portable-init.sh
     echo pkg_cache_dir=$(cygpath -w "$CygwinDir/../../Data/pkg-cache"^)
     echo sed -i -E "s/.*\\\pkg-cache/"$'\t'"${pkg_cache_dir//\\/\\\\}/" /etc/setup/setup.rc
     echo.
+    echo # Clean files in tmp older than 7 days and remove empty directories
+    echo find /tmp/ -type f -mtime +7 -delete
+    echo find /tmp/ -mindepth 1 -type d -empty -delete
+    echo.
 ) >"%CygwinDir%\cygwin-portable-init.sh" || goto :fail
 "%CygwinDir%\bin\dos2unix" "%CygwinDir%\cygwin-portable-init.sh" || goto :fail
 
