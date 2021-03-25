@@ -27,7 +27,7 @@ rem Choose a user name under which cygwin will run
 set CYGWIN_USERNAME=admin
 
 rem Select the default set of packages to be installed
-rem Post installation, either the files can be installed via running setup again or using apt-cyg
+rem Post installation, packages can be installed by running setup again or using apt-cyg
 set CYGWIN_PACKAGES=bash-completion,bc,curl,cygutils-extra,dos2unix,less,openssh,ping,rsync,time,unzip,vim,w3m,wget,zip
 
 rem If set to "yes", apt-cyg will be downloaded and installed
@@ -51,7 +51,7 @@ rem Dev option - Whether to retain intermediate files
 set RetainTemp=no
 
 rem Version and URI info
-set Version=20200720
+set Version=20210326
 set ProjectURI=https://cygwin-portable.sourceforge.io/
 
 echo ################################################################################
@@ -124,7 +124,7 @@ if "%CYGWIN_PACKAGES%" == "" (
     set Packages=wget,dos2unix,%CYGWIN_PACKAGES%
 )
 if "%CYGWIN_INSTALL_APT%" == "yes" (
-    set Packages=wget,gnupg2,%Packages%
+    set Packages=wget,libiconv,gnupg2,%Packages%
 )
 if "%CYGWIN_INSTALL_X%" == "yes" (
     set Packages=cygutils-x11,gvim,xinit,xlaunch,%Packages%
