@@ -16,26 +16,46 @@ The code is based on the methodology of the following two projects:
 
 CONFIGURATION OPTIONS:
 
-Select URL to the closest mirror from https://cygwin.com/mirrors.html
-CYGWIN_MIRROR=http://mirrors.kernel.org/sourceware/cygwin
+The following are the config vars available:
+- CYGWIN_MIRROR
+  Select URL to the closest mirror from <https://cygwin.com/mirrors.html>.
+- CYGWIN_USERNAME
+  Choose a user name under which cygwin will run (default is admin).
+- CYGWIN_PACKAGES
+  Select the default set of packages to be installed. Additional packages can be installed later.
+- CYGWIN_INSTALL_APT
+  If set to "yes", apt-cyg will be downloaded and installed.
+- CYGWIN_INSTALL_X
+  If set to 'yes', X server and related packages will be installed.
+- CYGWIN_INSTALL_PAF=yes
+  If set to 'yes', files for PortableApps.com integration will be created.
+  For this to work, the root for the installation should be <PortableAppsDir>/CygwinPortable.
+- CYGWIN_PATH
+  Path to be set for cygwin programs
 
-Choose a user name under which cygwin will run
-CYGWIN_USERNAME=admin
 
-Select the default set of packages to be installed. Additional packages can be installed later.
-CYGWIN_PACKAGES=bash-completion,bc,curl,cygutils-extra,dos2unix,less,openssh,ping,rsync,time,unzip,vim,w3m,wget,zip
+SETUP INFORMATION:
 
-If set to "yes", apt-cyg will be downloaded and installed
-CYGWIN_INSTALL_APT=yes
+The following major directories are created (relative to installation folder):
+- App/cygwin
+  Contains the cygwin installation
+- Data/<username>
+  Home directory for user
+- App/AppInfo
+  Optionally created if PortableApps.com format was selected
 
-If set to 'yes', X server and related packages will be installed
-CYGWIN_INSTALL_X=yes
-
-If set to 'yes', files for PortableApps.com integration will be created
-CYGWIN_INSTALL_PAF=yes
-
-Default path, add additional directories if required
-CYGWIN_PATH=%%SystemRoot%%\system32;%%SystemRoot%%
+The following launchers are created in the installation directory:
+- cygwin-portable-setup.cmd
+  The original script that can be rerun to update the installation.
+  If a new release of the script is available, it is safe to copy the new script and re-run.
+- cygwin-portable-setup-manual,cmd
+  This script is identical to above except for changing the cygwin installer to manual to allow user to select additional packages to install.
+- cygwin-portable-mintty.cmd
+  Portble mintty.
+- cygwin-portable-terminal.cmd
+  Portable cygwin terminal.
+- cygwin-portable-xserver.cmd
+  Portable xserver.
 
 
 VERSION HISTORY:
@@ -47,3 +67,4 @@ VERSION HISTORY:
 20200720 Trim default pkgs to install
 20210325 Add libiconv to pkg list if apt-cyg is selected
 20210330 Add launcher for mintty
+20210331 Made mintty options configurable

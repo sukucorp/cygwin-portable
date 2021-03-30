@@ -42,6 +42,9 @@ set CYGWIN_INSTALL_PAF=yes
 rem Default path, add additional directories if required
 set CYGWIN_PATH=%%SystemRoot%%\system32;%%SystemRoot%%
 
+rem Options for mintty
+set MINTTY_OPTIONS=--nopin --Title Cygwin-Portable -o Term=xterm-256color -o FontHeight=10 -o Columns=80 -o Rows=24 -o ScrollbackLines=5000 -o CursorType=Block
+
 rem ==============================================================================================================
 
 
@@ -303,7 +306,7 @@ echo # Creating launcher %InstallDir%cygwin-portable-mintty.cmd
     echo chdir "%%CygwinDir%%\bin"
     echo bash "%%CygwinDir%%\cygwin-portable-init.sh"
     echo.
-    echo mintty --nopin --Title Cygwin-Portable -o Term=xterm-256color -o FontHeight=10 -o Columns=80 -o Rows=24 -o ScrollbackLines=5000 --icon %%CygwinDir%%\Cygwin-Terminal.ico -
+    echo mintty %MINTTY_OPTIONS% --icon %%CygwinDir%%\Cygwin-Terminal.ico -
     echo.
     echo cd "%%WorkingDir%%"
 ) >"%InstallDir%cygwin-portable-mintty.cmd" || goto :fail
