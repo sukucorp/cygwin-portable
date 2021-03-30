@@ -67,4 +67,3 @@ VERSION HISTORY:
 20200720 Trim default pkgs to install
 20210325 Add libiconv to pkg list if apt-cyg is selected
 20210330 Add launcher for mintty
-20210331 Made mintty options configurable

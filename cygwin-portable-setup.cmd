@@ -54,7 +54,7 @@ rem Dev option - Whether to retain intermediate files
 set RetainTemp=no
 
 rem Version and URI info
-set Version=20210326
+set Version=20210330
 set ProjectURI=https://cygwin-portable.sourceforge.io/
 
 echo ################################################################################
