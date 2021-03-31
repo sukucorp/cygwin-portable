@@ -18,7 +18,9 @@ rem   https://github.com/vegardit/cygwin-portable-installer
 rem   https://github.com/zhubanRuban/ConCygSys
 rem
 rem ==============================================================================================================
-rem CONFIGURATION OPTIONS (All start with CYGWIN_ and in uppercase)
+rem DEFAULT CONFIGURATION OPTIONS
+rem Vars in cygwin-portable-config.bat will override these
+rem If any default value is changed below, update cygwin-portable-config.bat
 
 rem Select URL to the closest mirror from https://cygwin.com/mirrors.html
 set CYGWIN_MIRROR=http://mirrors.kernel.org/sourceware/cygwin
@@ -47,9 +49,6 @@ set MINTTY_OPTIONS=--nopin --Title Cygwin-Portable -o Term=xterm-256color -o Fon
 
 rem ==============================================================================================================
 
-
-rem WARNING: Code begins from here, if you feel a change is required below, create a bug request
-
 rem Dev option - Whether to retain intermediate files
 set RetainTemp=no
 
@@ -61,6 +60,12 @@ echo ###########################################################################
 echo # Installing Cygwin Portable V %Version%
 echo # HomePage %ProjectURI%
 echo ################################################################################
+
+rem Read config file if it exists
+if exist "cygwin-portable-config.bat" (
+	echo # Setting configuration as per user file
+	call cygwin-portable-config.bat
+)
 
 rem Root Folder for installation is the current directory
 set InstallDir=%~dp0

@@ -3,7 +3,7 @@ ABOUT
 
 Latest version can be accessed at https://cygwin-portable.sourceforge.io/
 
-Setup script that installs a portable cygwin with optional PortableApps.com platform integration.
+Setup script that installs a portable cygwin with PortableApps.com platform integration.
 
 Checkout or download the cygwin-portable-setup.cmd file and copy it to to the installation root. The installation root of this script is the current directory from which the script is executed. If this script is used for integrating with a PortableApps.com installation, copy this script to X:\PortableApps\CygwinPortable and execute from there
 
@@ -16,7 +16,7 @@ The code is based on the methodology of the following two projects:
 
 CONFIGURATION OPTIONS:
 
-The following are the config vars available:
+The following are the config vars available (This should be set in cygwin-portable-config.bat)
 - CYGWIN_MIRROR
   Select URL to the closest mirror from <https://cygwin.com/mirrors.html>.
 - CYGWIN_USERNAME
@@ -49,7 +49,7 @@ The following launchers are created in the installation directory:
   The original script that can be rerun to update the installation.
   If a new release of the script is available, it is safe to copy the new script and re-run.
 - cygwin-portable-setup-manual,cmd
-  This script is identical to above except for changing the cygwin installer to manual to allow user to select additional packages to install.
+  This script is identical to above except for changing the cygwin installer to manual so as to allow user to select additional packages to install.
 - cygwin-portable-mintty.cmd
   Portble mintty.
 - cygwin-portable-terminal.cmd
@@ -67,3 +67,4 @@ VERSION HISTORY:
 20200720 Trim default pkgs to install
 20210325 Add libiconv to pkg list if apt-cyg is selected
 20210330 Add launcher for mintty
+30300331 Add separate configuration file
