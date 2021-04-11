@@ -41,7 +41,7 @@ set CYGWIN_INSTALL_X=yes
 rem If set to 'yes', files for PortableApps.com integration will be created
 set CYGWIN_INSTALL_PAF=yes
 
-rem Default path, add additional directories if required
+rem Default path, add additional directories if required (System path is always apended to the path)
 set CYGWIN_PATH=%%SystemRoot%%\system32;%%SystemRoot%%
 
 rem Options for mintty
@@ -221,7 +221,7 @@ echo # Creating launcher %InstallDir%cygwin-portable-terminal.cmd
     echo set CygwinDir=%%~dp0App\cygwin
     echo set CygwinHomeDir=%%~dp0Data
     echo.
-    echo set PATH=%CYGWIN_PATH%;%%CygwinDir%%\bin;%%CygwinDir%%\usr\local\bin
+    echo set PATH=%CYGWIN_PATH%;%%CygwinDir%%\bin;%%CygwinDir%%\usr\local\bin;%%PATH%%
     echo set CYGWIN=nodosfilewarning
     echo.
     echo set USERNAME=%CYGWIN_USERNAME%
@@ -277,7 +277,7 @@ echo # Creating launcher %InstallDir%cygwin-portable-mintty.cmd
     echo set CygwinDir=%%~dp0App\cygwin
     echo set CygwinHomeDir=%%~dp0Data
     echo.
-    echo set PATH=%CYGWIN_PATH%;%%CygwinDir%%\bin;%%CygwinDir%%\usr\local\bin
+    echo set PATH=%CYGWIN_PATH%;%%CygwinDir%%\bin;%%CygwinDir%%\usr\local\bin;%%PATH%%
     echo set CYGWIN=nodosfilewarning
     echo.
     echo set USERNAME=%CYGWIN_USERNAME%
@@ -328,7 +328,7 @@ echo # Creating launcher %InstallDir%cygwin-portable-xserver.cmd
     echo set CygwinDir=%%~dp0App\cygwin
     echo set CygwinHomeDir=%%~dp0Data
     echo.
-    echo set PATH=%CYGWIN_PATH%;%%CygwinDir%%\bin;%%CygwinDir%%\usr\local\bin
+    echo set PATH=%CYGWIN_PATH%;%%CygwinDir%%\bin;%%CygwinDir%%\usr\local\bin;%%PATH%%
     echo set CYGWIN=nodosfilewarning
     echo.
     echo set USERNAME=%CYGWIN_USERNAME%

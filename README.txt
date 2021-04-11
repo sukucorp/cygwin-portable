@@ -67,4 +67,5 @@ VERSION HISTORY:
 20200720 Trim default pkgs to install
 20210325 Add libiconv to pkg list if apt-cyg is selected
 20210330 Add launcher for mintty
-30300331 Add separate configuration file
+20210331 Add separate configuration file
+20210411 Append System PATH to the PATH variable
