@@ -3,6 +3,8 @@ ABOUT
 
 Latest version can be accessed at https://github.com/sukucorp/cygwin-portable (legacy - https://cygwin-portable.sourceforge.io/)
 
+NOTE: Since the script is self-sustaining and cygwin infrastructure almost never changes, there are rarely any updates to the script. Try the script even if the release date is old.
+
 Setup script that installs a portable cygwin with PortableApps.com platform integration.
 
 Checkout or download the cygwin-portable-setup.cmd file and copy it to to the installation root. The installation root of this script is the current directory from which the script is executed. If this script is used for integrating with a PortableApps.com installation, copy this script to X:\PortableApps\CygwinPortable and execute from there
