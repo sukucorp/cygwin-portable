@@ -1,7 +1,7 @@
 ABOUT
 =====
 
-Latest version can be accessed at https://cygwin-portable.sourceforge.io/
+Latest version can be accessed at https://github.com/sukucorp/cygwin-portable (legacy - https://cygwin-portable.sourceforge.io/)
 
 Setup script that installs a portable cygwin with PortableApps.com platform integration.
 
@@ -69,3 +69,4 @@ VERSION HISTORY:
 20210330 Add launcher for mintty
 20210331 Add separate configuration file
 20210411 Append System PATH to the PATH variable
+20261202 Removed obsolete support and moved repo to github

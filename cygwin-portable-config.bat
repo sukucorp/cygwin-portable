@@ -17,10 +17,10 @@ rem CONFIGURATION OPTIONS
 rem Commented options are defaults, uncomment to change
 
 rem Select URL to the closest mirror from https://cygwin.com/mirrors.html
-rem set CYGWIN_MIRROR=http://mirrors.kernel.org/sourceware/cygwin
+rem set CYGWIN_MIRROR=https://mirrors.kernel.org/sourceware/cygwin
 
 rem Choose a user name under which cygwin will run
-rem set CYGWIN_USERNAME=admin
+rem set CYGWIN_USERNAME=tushar
 
 rem Select the default set of packages to be installed
 rem Post installation, packages can be installed by running setup again or using apt-cyg
@@ -30,10 +30,10 @@ rem If set to "yes", apt-cyg will be downloaded and installed
 rem set CYGWIN_INSTALL_APT=yes
 
 rem If set to 'yes', X server and related packages will be installed
-rem set CYGWIN_INSTALL_X=yes
+set CYGWIN_INSTALL_X=no
 
 rem If set to 'yes', files for PortableApps.com integration will be created
-rem set CYGWIN_INSTALL_PAF=yes
+set CYGWIN_INSTALL_PAF=no
 
 rem Default path, add additional directories if required
 rem set CYGWIN_PATH=%%SystemRoot%%\system32;%%SystemRoot%%
