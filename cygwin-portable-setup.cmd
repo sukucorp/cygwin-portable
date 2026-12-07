@@ -111,6 +111,7 @@ echo # Default packages installed: %Packages%
 
 rem Set pkg-cache directory
 set PkgCache=%InstallDir%Data\pkg-cache
+rd /s /q "%PkgCache%"
 
 rem Cygwin installer commandline options: https://www.cygwin.com/faq/faq.html#faq.setup.cli
 set SetupOptions=--no-admin
@@ -128,9 +129,9 @@ set SetupOptions=%SetupOptions% --quiet-mode
 echo # Running Cygwin setup - %SetupFile%
 "%CygwinDir%\%SetupFile%" %SetupOptions% ^
  --packages %Packages% || goto :fail
-if not "%RetainTemp%" == "yes" (
-    rd /s /q "%PkgCache%"
-)
+rem if not "%RetainTemp%" == "yes" (
+    rem rd /s /q "%PkgCache%"
+rem )
 del /q "%InstallDir%setup.log" >NUL 2>&1
 del /q "%InstallDir%setup.log.full" >NUL 2>&1
 
